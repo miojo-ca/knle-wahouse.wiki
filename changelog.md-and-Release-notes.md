@@ -49,3 +49,5 @@ Release notes不会深入到细节的技术内容。发行说明更加以用户�
 > 1. 更新频率： 确保及时更新Release notes。每次发布新版本时都应更新，以保持用户了解最新变化。
 > 1. 版本历史链接： 提供一个链接，用户可以查看先前版本的Release notes，这样他们可以查看到之前版本的变更情况。
 > 1. 易于访问和搜索： 确保Release notes易于访问，可以通过产品网站、应用内链接或其他适当的渠道找到，并易于搜索。
+
+附：![release note规范](https://solotzg.github.io/2021/09/13/ProjectManagement/release-notes-specification/)
