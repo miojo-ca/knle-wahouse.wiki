@@ -33,6 +33,8 @@
 > * test：增加测试
 > * chore：构建过程或辅助工具的变动
 
+tip:自动化生成changelog工具：commitizen & cz-conventional-changelog
+
 
 
 
