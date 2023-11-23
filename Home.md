@@ -11,8 +11,7 @@
 GitHub 每一个项目都有一个独立完整的 Wiki 页面，我们可以用它来实现项目信息管理，为项目提供更加完善的文档。我们可以把 Wiki作为项目文档的一个重要组成部分，将冗长、具体的文档整理成 Wiki，将精简的、概述性的内容，放到项目中或是 README.md 里。
 
 ## How do I use a wiki in github
-* 开启关闭wiki
-* GitHub 项目的 Wikis 功能，可在项目 Setting 中设置
+* 开启关闭wiki(GitHub 项目的 Wikis 功能，可在项目 Setting 中设置)
 * 创建和编辑页面
     1. 在Wiki 选项卡点击 Create the first page 按钮后会进入 Create new page 页面
     2. 编辑模式一般用markdown
