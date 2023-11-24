@@ -26,7 +26,6 @@ GitHub 每一个项目都有一个独立完整的 Wiki 页面，我们可以用�
 * 可以参考 Kingfisher 的页脚代码，放置多个超链接在这里供读者在阅读完某一页后快速跳转到关键的章节或页面去
 ```
 [Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
-![image](https://github.com/miojo-ca/knle-wahouse/assets/140274600/8c30c72d-981f-4497-8ab6-bf628819d478)
 ```
 * 当然也可以放一些奇怪的东西
 
